@@ -1,14 +1,14 @@
 /* Regime Map Embeds: the configurator's code generator and live preview.
- * The code it writes is the code https://regimemap.com/data-api/ writes: the functions
+ * The code it writes is the code https://regimemap.net/data-api/ writes: the functions
  * between "as on /data-api/" and "end of the copy" follow the tested generator of the
  * Hugging Face demo (regimemap-embed-kit/examples/huggingface-space). Don't change them
- * without checking the result against regimemap.com/data-api/.
+ * without checking the result against regimemap.net/data-api/.
  */
 (function () {
   'use strict';
   var d = document, form = d.getElementById('cfg-form');
   if (!form || !window.fetch || !window.Promise) return;
-  var PUB = 'https://regimemap.com', ORIGIN = PUB;
+  var PUB = 'https://regimemap.net', ORIGIN = PUB;
   var $ = function (id) { return d.getElementById(id); };
   var paths = {}, byIso = {}, byName = {}, measureSeq = 0;
   var s = { kind: 'map', country: 'FR', region: 'world', lang: 'en', theme: 'light', code: 'script', height: 340, product: 'online_casino' };
